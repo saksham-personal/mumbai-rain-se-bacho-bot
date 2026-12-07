@@ -4,11 +4,11 @@
     "last_observation": {
       "intensity_mm_hr": 0.0,
       "is_raining": false,
-      "observed_at": "2026-12-07T04:30:12.708045+00:00"
+      "observed_at": "2026-12-07T16:07:45.521672+00:00"
     },
     "was_raining_last_check": false
   },
   "_meta": {
-    "last_command_ts": 1796617812
+    "last_command_ts": 1796659665
   }
 }
